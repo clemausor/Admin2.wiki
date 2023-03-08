@@ -1,6 +1,6 @@
-Admin II : Analyse du choix d’une infrastructure Cloud
+# Admin II : Analyse du choix d’une infrastructure Cloud
 
-1. Identification des besoins fonctionnels pour l'hébergement des containers
+## 1. Identification des besoins fonctionnels pour l'hébergement des containers
 
 hébergement de l’infrastructure dans le cloud 
 migration facilitée en cas de changement de fournisseur 
@@ -8,7 +8,7 @@ sécurité de l’infrastructure
 réalisation en phase avec le développement durable 
 
 
-2. Identification des besoins techniques découlant de l'étape précédente
+## 2. Identification des besoins techniques découlant de l'étape précédente
 
 Afin de répondre aux besoins fonctionnels, les éléments techniques suivants devront être mis en place :
 
@@ -20,7 +20,7 @@ En résumé il faudra donc choisir le meilleur hébergeur cloud répondant aux b
 
 
 
-3. Identification des choix architecturaux à poser 
+## 3. Identification des choix architecturaux à poser 
 
 Il nous faut donc
 - un hébergeur de conteneurs répondant aux critères
@@ -28,9 +28,9 @@ Il nous faut donc
 - un VPN pour sécuriser l’accès aux services internes hébergés à distance
 
 
-4. Choix des solutions d’hébergement 
+## 4. Choix des solutions d’hébergement 
 
-4.1 Identification des critères de sélection
+### 4.1 Identification des critères de sélection
 
 Différents critères vont pouvoir nous aider dans la sélection de notre hébergeur cloud. 
 En toute logique, l’hébergeur doit prendre en charge les conteneurs Docker étant donné qu’on utilise ce format pour l’infrastructure. 
@@ -52,7 +52,7 @@ L’entreprise a instauré le développement durable comme valeur forte, cela do
 
 
 
-4.2 Identification des candidats
+### 4.2 Identification des candidats
 
 Il existe pas mal d’hébergeur cloud sur le marché dont les plus remarquables sont :
 
@@ -71,7 +71,7 @@ StackPath : Plateforme qui permet de traiter les conteneurs très rapidement. La
 Kamatera : Plateforme se revendiquant comme une des plus rapide et à un tarif avantageux. Permet d’ajouter des réseaux privés et pare-feux, fonctionne avec Windows et Linux. [3]
 
 
-5. Synthèse de la solution finale et de son architecture 
+## 5. Synthèse de la solution finale et de son architecture 
 
 Après analyses, notre choix final d’hébergeur cloud se tournera vers DigitalOcean. Le service correspond aux critères attendus et suffit amplement à cette petite entreprise. Digital Ocean est est un modèle de cloud computing IaaS, ce qui permet d’avoir plus de liberté sur la configuration de l’infrastructure. De plus, DigitalOcean propose un VPN, qui nous sera bien utile. Quant à la tarification, nous pouvons largement nous contenter du plan à 5€ par mois.
 
@@ -82,7 +82,7 @@ Après analyses, notre choix final d’hébergeur cloud se tournera vers Digital
 
 
 
-Bibliographie
+## Bibliographie
 
 
 Utilisation de ChatGPT dans le but de mieux comprendre l’hébergement cloud ainsi que les différentes solutions envisageables, leurs avantages et inconvénients ainsi que pour avoir son avis sur le fait d’héberger les services internes à distance.
