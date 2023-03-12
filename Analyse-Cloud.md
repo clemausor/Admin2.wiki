@@ -2,10 +2,10 @@
 
 ## 1. Identification des besoins fonctionnels pour l'hébergement des containers
 
-hébergement de l’infrastructure dans le cloud 
-migration facilitée en cas de changement de fournisseur 
-sécurité de l’infrastructure 
-réalisation en phase avec le développement durable 
+- hébergement de l’infrastructure dans le cloud 
+- migration facilitée en cas de changement de fournisseur 
+- sécurité de l’infrastructure 
+- réalisation en phase avec le développement durable 
 
 
 ## 2. Identification des besoins techniques découlant de l'étape précédente
