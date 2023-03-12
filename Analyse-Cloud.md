@@ -12,9 +12,9 @@
 
 Afin de répondre aux besoins fonctionnels, les éléments techniques suivants devront être mis en place :
 
-L’infrastructure sera hébergée dans le cloud
-L’hébergeur doit garantir la sécurité des données, une fiabilité et disponibilité suffisante ainsi qu’une évolutivité satisfaisante 
-La solution se doit d’être en phase avec le développement durable 
+- L’infrastructure sera hébergée dans le cloud
+- L’hébergeur doit garantir la sécurité des données, une fiabilité et disponibilité suffisante ainsi qu’une évolutivité satisfaisante 
+- La solution se doit d’être en phase avec le développement durable 
 
 En résumé il faudra donc choisir le meilleur hébergeur cloud répondant aux besoins de l’entreprise en prenant en compte la sécurité, la fiabilité, la disponibilité et le coût. 
 
