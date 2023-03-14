@@ -73,7 +73,7 @@ Kamatera : Plateforme se revendiquant comme une des plus rapide et à un tarif a
 
 ## 5. Synthèse de la solution finale et de son architecture 
 
-Après analyses, notre choix final d’hébergeur cloud se tournera vers DigitalOcean. Le service correspond aux critères attendus et suffit amplement à cette petite entreprise. Digital Ocean est est un modèle de cloud computing IaaS, ce qui permet d’avoir plus de liberté sur la configuration de l’infrastructure. De plus, DigitalOcean propose un VPN, qui nous sera bien utile. Cet hébergeur agit en phase avec le développement durable en utilisant des sources d'énergies renouvelables et en composant son empreinte carbone. Quant à la tarification, nous pouvons largement nous contenter du plan à 5€ par mois.
+Après analyses, notre choix final d’hébergeur cloud se tournera vers DigitalOcean. Le service correspond aux critères attendus et suffit amplement à cette petite entreprise. Digital Ocean est est un modèle de cloud computing IaaS, ce qui permet d’avoir plus de liberté sur la configuration de l’infrastructure. De plus, DigitalOcean propose un VPN, qui nous sera bien utile. Cet hébergeur agit en phase avec le développement durable en utilisant des sources d'énergies renouvelables et en compensant son empreinte carbone. Quant à la tarification, nous pouvons largement nous contenter du plan à 5€ par mois.
 
 
 
