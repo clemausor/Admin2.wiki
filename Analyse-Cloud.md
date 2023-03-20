@@ -12,9 +12,9 @@
 
 Afin de répondre aux besoins fonctionnels, les éléments techniques suivants devront être mis en place :
 
-- L’infrastructure sera hébergée dans le cloud
-- L’hébergeur doit garantir la sécurité des données, une fiabilité et disponibilité suffisante ainsi qu’une évolutivité satisfaisante 
-- La solution se doit d’être en phase avec le développement durable 
+- L’infrastructure sera hébergée dans le cloud grâce à un hébergeur de conteneurs
+- La configuration d'un pare-feu sera nécéssaire pour protéger le réseau interne
+- Un VPN sera mis en place pour sécuriser l'accès au réseau interne hébergé à distance
 
 En résumé il faudra donc choisir le meilleur hébergeur cloud répondant aux besoins de l’entreprise en prenant en compte la sécurité, la fiabilité, la disponibilité et le coût. 
 
@@ -22,10 +22,12 @@ En résumé il faudra donc choisir le meilleur hébergeur cloud répondant aux b
 
 ## 3. Identification des choix architecturaux à poser 
 
-Il nous faut donc
-- un hébergeur de conteneurs répondant aux critères
-- configurer un pare-feu pour protéger le réseau interne
-- un VPN pour sécuriser l’accès aux services internes hébergés à distance
+L'hébergeur doit être capable d'héberger notre infrastructure mais pas seulement. 
+- Il doit être en mesure de nous permettre de configurer un pare-feu pour protéger l'accès au réseau interne ainsi qu'à la DB 
+- Il doit également pouvoir nous fournir un VPN étant donné que les services internes seront hébergés à distance, les employés doivent pouvoir y accéder et communiquer avec, sans qu'aucune information de cette partie du réseau ne soit accessible par un tiers utilisateur et sans qu'aucune trace ne soit laissée sur le passage. 
+
+
+
 
 
 ## 4. Choix des solutions d’hébergement 
